@@ -201,16 +201,104 @@
     </div>
 
     <main>
-      <!-- ================= HERO ================= -->
-      <section class="hero">
+      <!-- ================= HERO: АКЦИЯ ================= -->
+      <!-- Цены акции заданы клиникой отдельно от прайса на странице услуг -->
+      <section class="hero hero--offer">
         <div class="hero__glow" data-parallax="0.06"></div>
-        <div class="container hero__grid">
+        <div class="container hero__grid hero__grid--offer">
           <div class="hero__content">
-            <span class="eyebrow" data-anim="up">Эстетика • Здоровье • Доверие</span>
+            <span class="eyebrow" data-anim="up">Соседям Митино</span>
 
             <h1 class="display d-1 hero__title" data-anim="up" data-split>
-              Восстановите зубы <em>выгоднее</em>
+              Имплант <em>+ циркон</em>
             </h1>
+
+            <p class="offer-price" data-anim="up" style="--delay: 0.1s">54&nbsp;900&nbsp;₽</p>
+            <p class="offer-lead" data-anim="up" style="--delay: 0.14s">Два этапа вместе</p>
+            <p class="offer-note" data-anim="up" style="--delay: 0.16s">
+              Состав пакета и дополнительные услуги уточняйте до начала лечения.
+            </p>
+
+            <div class="hero__actions" data-anim="up" style="--delay: 0.2s">
+              <a class="btn" href="#zapis">Записаться на приём</a>
+              <a class="btn btn--ghost" href="services">Все цены</a>
+            </div>
+
+            <div class="offer-contacts" data-anim="up" style="--delay: 0.24s">
+              <a data-field="phone" href="tel:+79651011144">+7 (965) 101-11-44</a>
+              <a data-field="phone-2" href="tel:+74957981044">+7 (495) 798-10-44</a>
+            </div>
+            <p class="hero__where" data-anim="up" style="--delay: 0.28s">
+              Москва, Митинская 44 — 1 минута от метро Митино
+            </p>
+          </div>
+
+          <div class="offer-panel" data-anim="up" style="--delay: 0.15s">
+            <h2 class="offer-panel__title">Цены на лечение</h2>
+            <p class="offer-panel__sub">План лечения врач составит после осмотра</p>
+
+            <ul class="offer-cards">
+              <li class="offer-card">
+                <span class="offer-card__name">Кариес с анестезией</span>
+                <span class="offer-card__note">Пломба в цвет зуба</span>
+                <span class="offer-card__price">6&nbsp;950&nbsp;₽</span>
+              </li>
+              <li class="offer-card">
+                <span class="offer-card__name">Коронка из диоксида циркония</span>
+                <span class="offer-card__note">Под цвет вашего зуба</span>
+                <span class="offer-card__price">24&nbsp;900&nbsp;₽</span>
+              </li>
+              <li class="offer-card">
+                <span class="offer-card__name">Коронка на имплант</span>
+                <span class="offer-card__note">Под ключ</span>
+                <span class="offer-card__price">29&nbsp;500&nbsp;₽</span>
+              </li>
+              <li class="offer-card">
+                <span class="offer-card__name">Съёмный протез</span>
+                <span class="offer-card__note">Всё включено</span>
+                <span class="offer-card__price">35&nbsp;000&nbsp;₽</span>
+              </li>
+            </ul>
+
+            <div class="canals">
+              <h3 class="canals__title">Лечение пульпита</h3>
+              <dl class="canals__list">
+                <div class="canals__row"><dt>1 канал</dt><dd>8&nbsp;500&nbsp;₽</dd></div>
+                <div class="canals__row"><dt>2 канала</dt><dd>10&nbsp;000&nbsp;₽</dd></div>
+                <div class="canals__row"><dt>3 канала</dt><dd>11&nbsp;500&nbsp;₽</dd></div>
+                <div class="canals__row"><dt>4 канала</dt><dd>13&nbsp;000&nbsp;₽</dd></div>
+              </dl>
+            </div>
+
+            <p class="offer-panel__legal">
+              Имеются противопоказания, необходима консультация специалиста.
+              Перед лечением врач согласует план и стоимость. Дополнительные
+              услуги и материалы оплачиваются отдельно, если потребуются.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= БЕГУЩАЯ СТРОКА ================= -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span class="marquee__item">Импланты Straumann и Nobel Biocare</span>
+          <span class="marquee__item">Прозрачные цены</span>
+          <span class="marquee__item">Скидки для всей семьи</span>
+          <span class="marquee__item">Импланты Straumann и Nobel Biocare</span>
+          <span class="marquee__item">Прозрачные цены</span>
+          <span class="marquee__item">Скидки для всей семьи</span>
+        </div>
+      </div>
+
+      <!-- ================= ПОЧЕМУ ВЫГОДНЕЕ ================= -->
+      <section class="section section--cream">
+        <div class="container hero__grid">
+          <div>
+            <span class="eyebrow" data-anim="up">Эстетика • Здоровье • Доверие</span>
+            <h2 class="display d-2" data-anim="up" data-split style="margin-top: 18px">
+              Восстановите зубы <em>выгоднее</em>
+            </h2>
 
             <p class="hero__claim" data-anim="up" style="--delay: 0.1s">
               <b>на 30% дешевле,</b><br />
@@ -245,43 +333,13 @@
                 </span>
               </li>
             </ul>
-
-            <div class="hero__actions" data-anim="up" style="--delay: 0.24s">
-              <a class="btn" href="#zapis">Записаться на приём</a>
-              <a class="btn btn--ghost" href="services">Услуги и цены</a>
-            </div>
-
-            <p class="hero__where" data-anim="up" style="--delay: 0.28s">
-              Москва, Митинская 44 — 2 минуты пешком от метро Митино
-            </p>
-
           </div>
 
           <div class="hero__media" data-anim="zoom" style="--delay: 0.15s">
-            <img
-              src="assets/img/clinic/hero-lounge.jpg"
-              alt="Зона ожидания стоматологии EMALIUS на Митинской, 44"
-              width="720"
-              height="900"
-              fetchpriority="high"
-            />
+            <img src="assets/img/clinic/hero-lounge.jpg" alt="Зона ожидания стоматологии EMALIUS на Митинской, 44" width="720" height="900" loading="lazy" />
           </div>
         </div>
-
-        <span class="scroll-hint">листайте</span>
       </section>
-
-      <!-- ================= БЕГУЩАЯ СТРОКА ================= -->
-      <div class="marquee" aria-hidden="true">
-        <div class="marquee__track">
-          <span class="marquee__item">Импланты Straumann и Nobel Biocare</span>
-          <span class="marquee__item">Прозрачные цены</span>
-          <span class="marquee__item">Скидки для всей семьи</span>
-          <span class="marquee__item">Импланты Straumann и Nobel Biocare</span>
-          <span class="marquee__item">Прозрачные цены</span>
-          <span class="marquee__item">Скидки для всей семьи</span>
-        </div>
-      </div>
 
       <!-- ================= О КЛИНИКЕ КОРОТКО ================= -->
       <section class="section">
